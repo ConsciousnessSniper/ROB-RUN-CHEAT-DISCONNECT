@@ -14,7 +14,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/consciousnesssniper/rob-run-cheat-disconnect/releases/download/V1/Disconnect-External.zip">
+  <a href="https://github.com/consciousnesssniper/rob-run-cheat-disconnect/releases/download/V2/Disconnect-External.zip">
     <img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download latest release" />
   </a>
 </p>
@@ -192,7 +192,7 @@ The software combines player ESP, aiming assistance, world and loot overlays, ra
 ## Releases
 
 <p>
-  <a href="https://github.com/consciousnesssniper/rob-run-cheat-disconnect/releases/download/V1/Disconnect-External.zip">
+  <a href="https://github.com/consciousnesssniper/rob-run-cheat-disconnect/releases/download/V2/Disconnect-External.zip">
     <img src="https://img.shields.io/badge/GET%20DISCONNECT-LATEST%20RELEASE-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Get Disconnect latest release" />
   </a>
 </p>
